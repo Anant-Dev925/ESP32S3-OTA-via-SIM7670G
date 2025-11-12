@@ -14,9 +14,7 @@ The device connects to a mobile network via GPRS/4G, checks a remote server for 
 It’s ideal for:<br>
 
 Industrial IoT devices<br>
-
 Remote sensor nodes<br>
-
 Smart meters or controllers deployed in the field<br>
 <br>
 ⚙️ Features<br>
@@ -51,20 +49,20 @@ http://yourdomain.com/release/firmware_vX.X.X.bin<br>
 5️⃣ After successful flashing, the ESP automatically reboots into the new firmware.<br>
 <br>
 🌐 Setting Up the OTA Server (Hostinger Example)<br>
-<br>
+
 1️⃣ Upload your firmware and version files to:<br>
-<br>
+
 public_html/release/<br>
 <br>
 2️⃣ Example file layout:<br>
-<br>
+
 public_html/<br>
 └── release/<br>
 ├── firmware_v1.0.1.bin<br>
 └── version.txt<br>
 <br>
 3️⃣ version.txt content:<br>
-<br>
+
 1.0.1<br>
 <br>
 4️⃣ Verify these URLs open in your browser:<br>
@@ -75,11 +73,8 @@ http://yourdomain.com/release/firmware_v1.0.1.bin<br>
 💻 Required Libraries<br>
 
 Install these from the Arduino Library Manager:<br>
-
 TinyGSM by v1.0.0+<br>
-
 ArduinoHttpClient<br>
-
 Update (built-in for ESP32)<br>
 <br>
 ⚡ Serial Output Example<br>
@@ -99,9 +94,7 @@ Update (built-in for ESP32)<br>
 🧰 Notes<br>
 <br>
 HTTP (port 80) is used for simplicity. HTTPS can be added later with valid certificates.<br>
-
 Always ensure stable GSM signal during OTA.<br>
-
 After each update, increment version in version.txt and rename .bin accordingly.<br>
 <br>
 🧾 License<br>
